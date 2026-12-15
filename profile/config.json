@@ -1,0 +1,96 @@
+{
+  "username": "SwapRocks-23",
+  "name": "Swapnil Srivastav",
+  "headerName": "Swapnil Srivastav",
+  "role": "CS student at Manipal University Jaipur. I build apps and local AI tools.",
+  "location": "Jaipur, India",
+
+  "photo": {
+    "file": "photo.jpg",
+    "crop": { "left": 0.16, "top": 0.16, "size": 0.7 },
+    "backgroundTolerance": 0
+  },
+
+  "about": [
+    { "message": "build: Cribe, a free app for sharing family recipes", "date": "today" },
+    { "message": "learn: React Native, Expo and Supabase", "date": "this week" },
+    { "message": "ship: GhostKey, RepoArena, Later and 3 more AI apps", "date": "Oct 2026" },
+    { "message": "init: first commit on GitHub", "date": "Jan 2026" }
+  ],
+
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "C", "icon": "c" },
+    { "name": "HTML", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "React Native", "icon": "react" },
+    { "name": "Expo", "icon": "expo" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Ollama", "icon": "ollama" },
+    { "name": "Vercel", "icon": "vercel" },
+    { "name": "Cloudflare", "icon": "cloudflare" },
+    { "name": "Git", "icon": "git" }
+  ],
+
+  "projects": [
+    {
+      "name": "Cribe",
+      "url": "https://cribe.dribe.me",
+      "description": "A free Android app for sharing family recipes. Download it at cribe.dribe.me.",
+      "language": "TypeScript",
+      "tags": ["Expo", "Supabase", "Android"]
+    },
+    {
+      "name": "GhostKey",
+      "url": "https://github.com/SwapRocks-23/GhostyKey",
+      "description": "Local secret forensics: finds leaked keys across files, Git history, ZIP backups and shell history.",
+      "language": "JavaScript",
+      "tags": ["Security", "Node.js", "Local AI"]
+    },
+    {
+      "name": "RepoArena",
+      "url": "https://github.com/SwapRocks-23/RepoArena",
+      "description": "Turns an engineering issue into a debate: two builders propose, a skeptic attacks, a judge scores.",
+      "language": "Python",
+      "tags": ["Open-source AI", "Ollama"]
+    },
+    {
+      "name": "Later",
+      "url": "https://github.com/SwapRocks-23/Later",
+      "description": "A private local AI that turns a messy brain dump into replies, checklists and reminders.",
+      "language": "JavaScript",
+      "tags": ["Local AI", "Ollama", "Productivity"]
+    }
+  ],
+
+  "links": [
+    { "type": "instagram", "label": "Instagram", "handle": "", "url": "" },
+    { "type": "github", "label": "GitHub", "handle": "@SwapRocks-23", "url": "https://github.com/SwapRocks-23" },
+    { "type": "linkedin", "label": "LinkedIn", "handle": "", "url": "" },
+    { "type": "email", "label": "Email", "handle": "Say hello", "url": "" }
+  ],
+
+  "languagesExclude": ["SwapRocks-23"],
+
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}

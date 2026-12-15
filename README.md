@@ -1,88 +1,16 @@
+<!-- Made by profile/render.mjs from profile/config.json. Edit those files, not this one. -->
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=220&section=header&text=Swapnil%20Srivastav&fontSize=42&fontColor=ffffff&fontAlignY=32&animation=twinkling&desc=Computer%20Science%20Engineering%20@%20Manipal%20University%20Jaipur&descAlignY=62&descSize=18" width="100%"/>
-
-<a href="https://github.com/swapnil-coder5">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=Computer+Science+Student+%40+MUJ;Building+with+TypeScript+%26+Python;FastAPI+Backend+Developer;Currently+building+something+new+%F0%9F%9A%A7" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=swapnil-coder5&label=Profile%20Views&color=7dd3fc&style=flat" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/swapnil-coder5?label=Followers&style=flat&color=7dd3fc" alt="Followers"/>
-
+<a href="https://github.com/SwapRocks-23"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="Swapnil Srivastav: CS student at Manipal University Jaipur. I build apps and local AI tools. Jaipur, India."></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me, as a git log: build: Cribe, a free app for sharing family recipes (today); learn: React Native, Expo and Supabase (this week); ship: GhostKey, RepoArena, Later and 3 more AI apps (Oct 2026); init: first commit on GitHub (Jan 2026)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Tech stack: TypeScript, JavaScript, Python, C, HTML, CSS, React Native, Expo, Node.js, FastAPI, Supabase, PostgreSQL, Ollama, Vercel, Cloudflare, Git."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Sample data. GitHub stats: 642 commits, 38 prs, 21 issues, 12 stars, 8 repos."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Sample data. Top languages by code size: JavaScript 47%, Python 32%, TypeScript 11%, HTML 6%, Other 4%."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Sample data. Contribution graph for the last year: 914 contributions (Dec 14, 2025 - Dec 15, 2026), 7 days current streak (Dec 9 - Dec 15, 2026), 25 days longest streak (Jun 22 - Jul 16, 2026)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects: 4 repos."></picture>
+<a href="https://cribe.dribe.me"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-cribe-dark.svg"><img src="profile/cards/project-cribe-light.svg" width="49%" alt="Cribe: A free Android app for sharing family recipes. Download it at cribe.dribe.me. Main language: TypeScript."></picture></a>
+<a href="https://github.com/SwapRocks-23/GhostyKey"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-ghostkey-dark.svg"><img src="profile/cards/project-ghostkey-light.svg" width="49%" alt="GhostKey: Local secret forensics: finds leaked keys across files, Git history, ZIP backups and shell history. Main language: JavaScript."></picture></a>
+<a href="https://github.com/SwapRocks-23/RepoArena"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-repoarena-dark.svg"><img src="profile/cards/project-repoarena-light.svg" width="49%" alt="RepoArena: Turns an engineering issue into a debate: two builders propose, a skeptic attacks, a judge scores. Main language: Python."></picture></a>
+<a href="https://github.com/SwapRocks-23/Later"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-later-dark.svg"><img src="profile/cards/project-later-light.svg" width="49%" alt="Later: A private local AI that turns a messy brain dump into replies, checklists and reminders. Main language: JavaScript."></picture></a>
+<a href="https://github.com/SwapRocks-23"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img src="profile/cards/link-github-light.svg" width="23%" alt="GitHub: @SwapRocks-23"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main. Everything up-to-date."></picture>
 </div>
-
-<br/>
-
-## 🧠 Who I Am
-
-```typescript
-const swapnil = {
-  title: "Computer Science Student @ Manipal University Jaipur",
-  stack: ["TypeScript", "Python", "FastAPI", "C", "JavaScript", "HTML", "CSS"],
-  launchedProjects: ["🚧 Currently building — details coming soon"],
-  status: "Building cool things, one commit at a time",
-  openTo: ["Collaboration", "Learning opportunities", "Interesting projects"],
-};
-```
-
-<br/>
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=ts,js,py,c,html,css" alt="Languages"/>
-
-**Backend**
-
-<img src="https://skillicons.dev/icons?i=fastapi,py" alt="Backend"/>
-
-<br/>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=swapnil-coder5&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=c0caf5&hide_border=false" alt="GitHub Stats" width="48%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=swapnil-coder5&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c0caf5&hide_border=false" alt="Top Languages" width="48%"/>
-
-<img src="https://streak-stats.demolab.com/?user=swapnil-coder5&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" alt="GitHub Streak"/>
-
-</div>
-
-## 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=swapnil-coder5&theme=nord&no-frame=true&no-bg=true&margin-w=8" alt="Trophies"/>
-
-</div>
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=swapnil-coder5&theme=react-dark&color=7dd3fc&line=7dd3fc&point=ffffff&hide_border=true" alt="Activity Graph" width="100%"/>
-
-</div>
-
-<br/>
-
-## 🔗 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/swapnil-srivastav505">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://www.instagram.com/swap.xsriv/">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=120&section=footer&animation=twinkling" width="100%"/>
