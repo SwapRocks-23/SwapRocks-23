@@ -70,9 +70,7 @@
 
   "links": [
     { "type": "instagram", "label": "Instagram", "handle": "", "url": "" },
-    { "type": "github", "label": "GitHub", "handle": "@SwapRocks-23", "url": "https://github.com/SwapRocks-23" },
-    { "type": "linkedin", "label": "LinkedIn", "handle": "", "url": "" },
-    { "type": "email", "label": "Email", "handle": "Say hello", "url": "" }
+    { "type": "linkedin", "label": "LinkedIn", "handle": "", "url": "" }
   ],
 
   "languagesExclude": ["SwapRocks-23"],
